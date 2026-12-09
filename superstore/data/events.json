@@ -42,6 +42,27 @@
           "current": "OK"
         }
       ]
+    },
+    {
+      "event_id": "20261209T213608Z-423cf52613",
+      "checked_at": "2026-12-09T21:36:08Z",
+      "product": {
+        "name": "Beyblade X Starter Pack Set Assortment",
+        "code": "21595715_EA",
+        "search_term": "Beyblade X Starter Pack",
+        "banner": "superstore"
+      },
+      "changes": [
+        {
+          "store_id": "1080",
+          "store_name": "Argentia Road",
+          "area": "Mississauga",
+          "region": "Peel Region",
+          "address": "3050 Argentia Rd, Mississauga, ON",
+          "previous": "LOW",
+          "current": "OK"
+        }
+      ]
     }
   ]
 }
