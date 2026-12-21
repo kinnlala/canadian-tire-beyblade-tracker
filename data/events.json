@@ -1431,6 +1431,51 @@
           "delta": 3
         }
       ]
+    },
+    {
+      "event_id": "20261221T185555Z-0034b544ac",
+      "checked_at": "2026-12-21T18:55:55Z",
+      "sku": "1501281",
+      "canadian_tire_item": "150-1281-6",
+      "product": "BeyBlade X Starter Pack",
+      "changes": [
+        {
+          "store_id": "0010",
+          "store_name": "Brampton Shoppers World",
+          "area": "Brampton",
+          "region": "Peel Region",
+          "previous": 4,
+          "current": 8,
+          "delta": 4
+        },
+        {
+          "store_id": "0305",
+          "store_name": "Bramalea",
+          "area": "Brampton",
+          "region": "Peel Region",
+          "previous": 1,
+          "current": 7,
+          "delta": 6
+        },
+        {
+          "store_id": "0675",
+          "store_name": "McLaughlin Road",
+          "area": "Brampton",
+          "region": "Peel Region",
+          "previous": 5,
+          "current": 13,
+          "delta": 8
+        },
+        {
+          "store_id": "0140",
+          "store_name": "Milton",
+          "area": "Milton",
+          "region": "Halton Region",
+          "previous": 2,
+          "current": 6,
+          "delta": 4
+        }
+      ]
     }
   ]
 }
