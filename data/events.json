@@ -1476,6 +1476,33 @@
           "delta": 4
         }
       ]
+    },
+    {
+      "event_id": "20261222T012334Z-80387fb65e",
+      "checked_at": "2026-12-22T01:23:34Z",
+      "sku": "1501281",
+      "canadian_tire_item": "150-1281-6",
+      "product": "BeyBlade X Starter Pack",
+      "changes": [
+        {
+          "store_id": "0214",
+          "store_name": "Eglinton & Caledonia",
+          "area": "Toronto",
+          "region": "Toronto",
+          "previous": 13,
+          "current": 17,
+          "delta": 4
+        },
+        {
+          "store_id": "0273",
+          "store_name": "Main & Danforth",
+          "area": "Toronto",
+          "region": "Toronto",
+          "previous": 5,
+          "current": 8,
+          "delta": 3
+        }
+      ]
     }
   ]
 }
