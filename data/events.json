@@ -1548,6 +1548,42 @@
           "delta": 14
         }
       ]
+    },
+    {
+      "event_id": "20261223T021835Z-b0e17865d6",
+      "checked_at": "2026-12-23T02:18:35Z",
+      "sku": "1501281",
+      "canadian_tire_item": "150-1281-6",
+      "product": "BeyBlade X Starter Pack",
+      "changes": [
+        {
+          "store_id": "0119",
+          "store_name": "Islington & 401",
+          "area": "Etobicoke",
+          "region": "Toronto",
+          "previous": 2,
+          "current": 10,
+          "delta": 8
+        },
+        {
+          "store_id": "0150",
+          "store_name": "Yonge & Church",
+          "area": "Toronto",
+          "region": "Toronto",
+          "previous": 0,
+          "current": 32,
+          "delta": 32
+        },
+        {
+          "store_id": "0192",
+          "store_name": "Sheppard Ave.",
+          "area": "North York",
+          "region": "Toronto",
+          "previous": 19,
+          "current": 23,
+          "delta": 4
+        }
+      ]
     }
   ]
 }
