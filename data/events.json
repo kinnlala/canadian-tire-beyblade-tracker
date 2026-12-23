@@ -1584,6 +1584,60 @@
           "delta": 4
         }
       ]
+    },
+    {
+      "event_id": "20261223T171538Z-0b501e09d2",
+      "checked_at": "2026-12-23T17:15:38Z",
+      "sku": "1501281",
+      "canadian_tire_item": "150-1281-6",
+      "product": "BeyBlade X Starter Pack",
+      "changes": [
+        {
+          "store_id": "0069",
+          "store_name": "Newmarket",
+          "area": "Newmarket",
+          "region": "York Region",
+          "previous": 2,
+          "current": 6,
+          "delta": 4
+        },
+        {
+          "store_id": "0294",
+          "store_name": "Albion & Kipling",
+          "area": "Etobicoke",
+          "region": "Toronto",
+          "previous": 10,
+          "current": 14,
+          "delta": 4
+        },
+        {
+          "store_id": "0654",
+          "store_name": "Leslie & Lake Shore",
+          "area": "Toronto",
+          "region": "Toronto",
+          "previous": 1,
+          "current": 6,
+          "delta": 5
+        },
+        {
+          "store_id": "0197",
+          "store_name": "Bolton",
+          "area": "Caledon / Bolton",
+          "region": "Peel Region",
+          "previous": 2,
+          "current": 6,
+          "delta": 4
+        },
+        {
+          "store_id": "0346",
+          "store_name": "Mavis & Dundas",
+          "area": "Mississauga",
+          "region": "Peel Region",
+          "previous": 1,
+          "current": 5,
+          "delta": 4
+        }
+      ]
     }
   ]
 }
