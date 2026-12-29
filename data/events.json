@@ -1638,6 +1638,24 @@
           "delta": 4
         }
       ]
+    },
+    {
+      "event_id": "20261229T233624Z-35b615fe8c",
+      "checked_at": "2026-12-29T23:36:24Z",
+      "sku": "1501281",
+      "canadian_tire_item": "150-1281-6",
+      "product": "BeyBlade X Starter Pack",
+      "changes": [
+        {
+          "store_id": "0070",
+          "store_name": "The Queensway",
+          "area": "Etobicoke",
+          "region": "Toronto",
+          "previous": 1,
+          "current": 4,
+          "delta": 3
+        }
+      ]
     }
   ]
 }
