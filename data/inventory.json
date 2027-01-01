@@ -4,12 +4,15 @@
   "canadian_tire_item": "150-1281-6",
   "product": "BeyBlade X Starter Pack",
   "source": "Canadian Tire PriceAvailability API",
-  "checked_at": "2027-01-01T17:22:51Z",
+  "checked_at": "2027-01-01T23:35:54Z",
   "baseline_complete": true,
-  "fresh_store_count": 60,
+  "fresh_store_count": 49,
   "known_store_count": 60,
   "last_run_alert": null,
-  "errors": {},
+  "errors": {
+    "Halton Region": "Halton Region: all Canadian Tire API requests failed (0140: store 0140: HTTP Error 403: Forbidden; 0159: store 0159: HTTP Error 403: Forbidden; 0143: store 0143: HTTP Error 403: Forbidden; 0122: store 0122: HTTP Error 403: Forbidden; 0429: store 0429: HTTP Error 403: Forbidden)",
+    "Peterborough + Barrie": "Peterborough + Barrie: all Canadian Tire API requests failed (0660: store 0660: HTTP Error 403: Forbidden; 0081: store 0081: HTTP Error 403: Forbidden; 0444: store 0444: HTTP Error 403: Forbidden; 0006: store 0006: HTTP Error 403: Forbidden)"
+  },
   "stores": {
     "0187": {
       "name": "Whitby South",
@@ -19,7 +22,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0460": {
       "name": "Whitby North",
@@ -29,7 +32,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0075": {
       "name": "Oshawa Mid",
@@ -39,7 +42,7 @@
       "previous_quantity": 7,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0336": {
       "name": "Oshawa North",
@@ -49,7 +52,7 @@
       "previous_quantity": 3,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0160": {
       "name": "Ajax",
@@ -59,7 +62,7 @@
       "previous_quantity": 12,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0324": {
       "name": "Pickering",
@@ -69,7 +72,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0170": {
       "name": "Bowmanville",
@@ -79,7 +82,7 @@
       "previous_quantity": 21,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0127": {
       "name": "Uxbridge",
@@ -89,7 +92,7 @@
       "previous_quantity": 5,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0226": {
       "name": "Port Perry",
@@ -99,7 +102,7 @@
       "previous_quantity": 1,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0164": {
       "name": "Markham",
@@ -109,7 +112,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0087": {
       "name": "Richmond Hill",
@@ -119,7 +122,7 @@
       "previous_quantity": 4,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0697": {
       "name": "Richmond Hill North",
@@ -129,7 +132,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0399": {
       "name": "Markham East",
@@ -139,7 +142,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0653": {
       "name": "Maple (Vaughan)",
@@ -149,7 +152,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0237": {
       "name": "Woodbridge",
@@ -159,7 +162,7 @@
       "previous_quantity": 6,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0321": {
       "name": "Dufferin & 407 (Thornhill)",
@@ -169,7 +172,7 @@
       "previous_quantity": 15,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0189": {
       "name": "Aurora",
@@ -179,7 +182,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0069": {
       "name": "Newmarket",
@@ -189,7 +192,7 @@
       "previous_quantity": 1,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0280": {
       "name": "Stouffville",
@@ -199,7 +202,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0134": {
       "name": "Keswick",
@@ -209,7 +212,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0019": {
       "name": "Lawrence & Allen Expwy",
@@ -219,7 +222,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0030": {
       "name": "Warden & Eglinton",
@@ -229,7 +232,7 @@
       "previous_quantity": 6,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0070": {
       "name": "The Queensway",
@@ -239,7 +242,7 @@
       "previous_quantity": 4,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0119": {
       "name": "Islington & 401",
@@ -249,7 +252,7 @@
       "previous_quantity": 4,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0126": {
       "name": "Yonge & Steeles",
@@ -259,7 +262,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0150": {
       "name": "Yonge & Church",
@@ -269,7 +272,7 @@
       "previous_quantity": 21,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0175": {
       "name": "Cedarbrae",
@@ -279,7 +282,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0182": {
       "name": "West Toronto (Stockyards)",
@@ -289,7 +292,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0192": {
       "name": "Sheppard Ave.",
@@ -299,7 +302,7 @@
       "previous_quantity": 15,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0209": {
       "name": "Kingston Rd",
@@ -309,7 +312,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0214": {
       "name": "Eglinton & Caledonia",
@@ -319,7 +322,7 @@
       "previous_quantity": 15,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0264": {
       "name": "Agincourt",
@@ -329,7 +332,7 @@
       "previous_quantity": 3,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0273": {
       "name": "Main & Danforth",
@@ -339,7 +342,7 @@
       "previous_quantity": 1,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0294": {
       "name": "Albion & Kipling",
@@ -349,7 +352,7 @@
       "previous_quantity": 13,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0427": {
       "name": "Scarborough East (Rylander)",
@@ -359,7 +362,7 @@
       "previous_quantity": 16,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0459": {
       "name": "Eglinton & Laird",
@@ -369,17 +372,17 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0600": {
       "name": "Toronto Eaton Centre",
       "area": "Toronto",
       "region": "Toronto",
-      "quantity": 327,
+      "quantity": 322,
       "previous_quantity": 327,
-      "delta": 0,
+      "delta": -5,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0621": {
       "name": "Liberty Village",
@@ -389,7 +392,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0654": {
       "name": "Leslie & Lake Shore",
@@ -399,7 +402,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0010": {
       "name": "Brampton Shoppers World",
@@ -409,7 +412,7 @@
       "previous_quantity": 4,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0152": {
       "name": "Dixie & Dundas",
@@ -419,7 +422,7 @@
       "previous_quantity": 3,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0169": {
       "name": "Meadowvale",
@@ -429,7 +432,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0197": {
       "name": "Bolton",
@@ -439,7 +442,7 @@
       "previous_quantity": 6,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0241": {
       "name": "Southdown",
@@ -449,7 +452,7 @@
       "previous_quantity": 8,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0305": {
       "name": "Bramalea",
@@ -459,7 +462,7 @@
       "previous_quantity": 7,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0346": {
       "name": "Mavis & Dundas",
@@ -469,7 +472,7 @@
       "previous_quantity": 5,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0411": {
       "name": "Trinity Common",
@@ -479,7 +482,7 @@
       "previous_quantity": 2,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0497": {
       "name": "Heartland",
@@ -489,7 +492,7 @@
       "previous_quantity": 0,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0675": {
       "name": "McLaughlin Road",
@@ -499,7 +502,7 @@
       "previous_quantity": 8,
       "delta": 0,
       "fresh": true,
-      "last_success_at": "2027-01-01T17:22:51Z"
+      "last_success_at": "2027-01-01T23:35:54Z"
     },
     "0122": {
       "name": "Burlington Fairview",
@@ -507,8 +510,8 @@
       "region": "Halton Region",
       "quantity": 11,
       "previous_quantity": 11,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0140": {
@@ -517,8 +520,8 @@
       "region": "Halton Region",
       "quantity": 4,
       "previous_quantity": 4,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0143": {
@@ -527,8 +530,8 @@
       "region": "Halton Region",
       "quantity": 1,
       "previous_quantity": 1,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0159": {
@@ -537,8 +540,8 @@
       "region": "Halton Region",
       "quantity": 0,
       "previous_quantity": 0,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0412": {
@@ -547,8 +550,8 @@
       "region": "Halton Region",
       "quantity": 0,
       "previous_quantity": 0,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0424": {
@@ -557,8 +560,8 @@
       "region": "Halton Region",
       "quantity": 0,
       "previous_quantity": 0,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0429": {
@@ -567,8 +570,8 @@
       "region": "Halton Region",
       "quantity": 30,
       "previous_quantity": 30,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0081": {
@@ -577,8 +580,8 @@
       "region": "Peterborough",
       "quantity": 4,
       "previous_quantity": 4,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0660": {
@@ -587,8 +590,8 @@
       "region": "Peterborough",
       "quantity": 17,
       "previous_quantity": 17,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0006": {
@@ -597,8 +600,8 @@
       "region": "Barrie",
       "quantity": 0,
       "previous_quantity": 0,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     },
     "0444": {
@@ -607,8 +610,8 @@
       "region": "Barrie",
       "quantity": 0,
       "previous_quantity": 0,
-      "delta": 0,
-      "fresh": true,
+      "delta": null,
+      "fresh": false,
       "last_success_at": "2027-01-01T17:22:51Z"
     }
   },
@@ -617,8 +620,6 @@
     "York Region": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 11/11 succeeded)",
     "Toronto West + Central": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 10/10 succeeded)",
     "Toronto East + North": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 9/9 succeeded)",
-    "Peel Region": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 10/10 succeeded)",
-    "Halton Region": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 7/7 succeeded)",
-    "Peterborough + Barrie": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 4/4 succeeded)"
+    "Peel Region": "https://www.canadiantire.ca/api/v1/product/api/v2/product/sku/PriceAvailability (per-store POST; 10/10 succeeded)"
   }
 }
